@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registro de Personas</title>
+    <link rel="stylesheet" href="css/estilo.css">
+    <script src="js/script.js"></script>
+</head>
+<body>
+    <h1>Registro de Personas</h1>
+
+    <form name="FormularioPersona" onsubmit="agregarPersona(this); return false;">
+        <table border="1">
+            <tr>
+                <td>Código:</td>
+                <td><input type="text" name="codigo" maxlength="5" required></td>
+            </tr>
+            <tr>
+                <td>Nombre:</td>
+                <td><input type="text" name="nombre" maxlength="10" required></td>
+            </tr>
+            <tr>
+                <td>Estatus:</td>
+                <td><input type="text" name="estatus" maxlength="1" required></td>
+            </tr>
+            <tr>
+                <td colspan="2"><button type="submit">Guardar</button></td>
+            </tr>
+        </table>
+    </form>
+
+    <h2>Lista de Personas</h2>
+    <table border="1" id="tablaPersonas">
+        <thead>
+            <tr>
+                <th>Código</th>
+                <th>Nombre</th>
+                <th>Estatus</th>
+            </tr>
+        </thead>
+        <tbody></tbody>
+    </table>
+</body>
+</html>

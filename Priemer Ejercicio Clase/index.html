@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/estilo.css">
+    <title>Document</title>
+    <script src="js/script.js"></script>
+</head>
+<body>
+    <div>
+        <h1>Calculadora de Area</h1>
+        <table border="1">
+            <thead>
+                <tr>
+                    <th>Ingrese el radio del circulo</th>
+                    
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                   <form name="Formulario" onsubmit="AreaCirculo(this); return false;">
+                     <td>
+                        <label>Radio:</label>
+                        <input type="number" name="expresion" required>
+                    </td>
+                    <td><button type="submit">Calcular</button></td>
+                   
+                </tr>
+                <tr>
+                    <td>Area del circulo</td>
+                    <td><input type="text" name="resultado" size="15"></td>
+                </tr>
+                </form>
+            </tbody>
+        </table>
+    </div>
+    <br>
+    <form>
+        <section>
+            <span onclick="saludo()">Clicl para msj SALUDO</span>
+        </section>
+    </form>
+</body>
+</html>
